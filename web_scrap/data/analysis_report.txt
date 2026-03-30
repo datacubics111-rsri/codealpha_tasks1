@@ -1,0 +1,24 @@
+------------------------------------------------------------
+BOOK DATA ANALYSIS REPORT
+------------------------------------------------------------
+
+Generated: 2026-03-30 17:49:21.950099
+Total books analyzed: 100
+
+PRICE STATISTICS:
+  Mean: £34.56
+  Median: £34.78
+  Std Dev: £14.64
+  Min: £10.16
+  Max: £58.11
+
+RATING DISTRIBUTION:
+  1 stars: 22 books
+  2 stars: 19 books
+  3 stars: 22 books
+  4 stars: 18 books
+  5 stars: 19 books
+
+AVAILABILITY:
+  In stock: 100
+  Out of stock: 0
