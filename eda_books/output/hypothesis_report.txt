@@ -1,0 +1,6 @@
+HYPOTHESIS TESTING REPORT
+======================================================================
+
+Significance Level: α = 0.05
+Decision Rule: Reject H0 if p-value < 0.05
+

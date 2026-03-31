@@ -1,0 +1,133 @@
+======================================================================
+ BOOKS DATASET - COMPLETE EDA REPORT
+Generated: 2026-03-31 22:45:41
+======================================================================
+
+ TABLE OF CONTENTS
+----------------------------------------------------------------------
+1. Dataset Overview
+2. Data Quality Assessment
+3. Key Findings
+4. Statistical Insights
+5. Anomalies & Issues Detected
+6. Hypothesis Testing Summary
+7. Recommendations
+
+
+======================================================================
+1. DATASET OVERVIEW
+======================================================================
+
+Source: books.toscrape.com
+Total Books: 10,000
+Total Features: 23
+
+Columns: book_id, goodreads_book_id, best_book_id, work_id, books_count, isbn, isbn13, authors, original_publication_year, original_title, title, language_code, average_rating, ratings_count, work_ratings_count, work_text_reviews_count, ratings_1, ratings_2, ratings_3, ratings_4, ratings_5, image_url, small_image_url
+
+
+======================================================================
+2. DATA QUALITY ASSESSMENT
+======================================================================
+
+Data Completeness: 100.0%
+Missing Values: 5
+Duplicate Rows: 0
+
+
+======================================================================
+3. KEY FINDINGS
+======================================================================
+
+
+======================================================================
+4. STATISTICAL INSIGHTS
+======================================================================
+
+Descriptive Statistics:
+        book_id  goodreads_book_id  ...   ratings_4   ratings_5
+count  10000.00           10000.00  ...    10000.00    10000.00
+mean    5000.50         5264696.51  ...    19965.70    23789.81
+std     2886.90         7575461.86  ...    51447.36    79768.89
+min        1.00               1.00  ...      750.00      754.00
+25%     2500.75           46275.75  ...     5405.75     5334.00
+50%     5000.50          394965.50  ...     8269.50     8836.00
+75%     7500.25         9382225.25  ...    16023.50    17304.50
+max    10000.00        33288638.00  ...  1481305.00  3011543.00
+
+[8 rows x 16 columns]
+
+
+======================================================================
+5. ANOMALIES & ISSUES DETECTED
+======================================================================
+
+   goodreads_book_id: 345 outliers detected (3.5%)
+
+   best_book_id: 357 outliers detected (3.6%)
+
+   work_id: 601 outliers detected (6.0%)
+
+   books_count: 844 outliers detected (8.4%)
+
+   isbn13: 1079 outliers detected (10.8%)
+
+   original_publication_year: 1031 outliers detected (10.3%)
+
+   average_rating: 158 outliers detected (1.6%)
+
+   ratings_count: 1163 outliers detected (11.6%)
+
+   work_ratings_count: 1143 outliers detected (11.4%)
+
+   work_text_reviews_count: 1005 outliers detected (10.1%)
+
+   ratings_1: 1140 outliers detected (11.4%)
+
+   ratings_2: 1156 outliers detected (11.6%)
+
+   ratings_3: 1149 outliers detected (11.5%)
+
+   ratings_4: 1131 outliers detected (11.3%)
+
+   ratings_5: 1158 outliers detected (11.6%)
+
+
+======================================================================
+6. HYPOTHESIS TESTING SUMMARY
+======================================================================
+HYPOTHESIS TESTING REPORT
+======================================================================
+
+Significance Level: Î± = 0.05
+Decision Rule: Reject H0 if p-value < 0.05
+
+
+
+
+======================================================================
+7. RECOMMENDATIONS FOR FURTHER ANALYSIS
+======================================================================
+
+1. COLLECT MORE DATA:
+   - Scrape book descriptions for text analysis
+   - Add publication dates for time-series analysis
+   - Include author information for author analysis
+
+2. DEEPER ANALYSIS:
+   - Build a price prediction model using machine learning
+   - Cluster books by similarity
+   - Analyze what makes a book highly rated
+
+3. DATA QUALITY IMPROVEMENTS:
+   - Verify outlier values manually
+   - Cross-reference with another data source
+   - Collect more reviews data
+
+4. VISUALIZATION IMPROVEMENTS:
+   - Create interactive dashboards
+   - Build word clouds from titles
+   - Create animated visualizations of trends
+
+======================================================================
+END OF REPORT
+======================================================================

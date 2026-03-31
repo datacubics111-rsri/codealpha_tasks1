@@ -1,0 +1,114 @@
+DATA CLEANING REPORT
+================================================================================
+
+Source file: data\books.csv
+Original dataset: 10000 rows x 23 columns
+Cleaned dataset: 10000 rows x 23 columns
+Rows removed: 0
+
+MISSING VALUES BEFORE CLEANING:
+--------------------------------------------------------------------------------
+                   Column  Missing_Count  Percentage
+            language_code           1084       10.84
+                     isbn            700        7.00
+                   isbn13            585        5.85
+           original_title            585        5.85
+original_publication_year             21        0.21
+
+CHANGES MADE DURING CLEANING:
+--------------------------------------------------------------------------------
+1. Filled 585 missing values in 'isbn13' with median (9780451528640.00)
+2. Filled 21 missing values in 'original_publication_year' with median (2004.00)
+3. Filled 700 missing values in 'isbn' with 'Unknown'
+4. Filled 585 missing values in 'original_title' with 'Unknown'
+5. Filled 1084 missing values in 'language_code' with 'Unknown'
+6. Stripped leading/trailing whitespace from all text columns
+
+OUTLIER REPORT:
+--------------------------------------------------------------------------------
+book_id: 0 outliers (0.00%)
+  Normal range: -4998.50 to 14999.50
+goodreads_book_id: 345 outliers (3.45%)
+  Normal range: -13957648.50 to 23386149.50
+best_book_id: 357 outliers (3.57%)
+  Normal range: -14334389.38 to 24018413.62
+work_id: 601 outliers (6.01%)
+  Normal range: -19254519.88 to 34781109.12
+books_count: 844 outliers (8.44%)
+  Normal range: -43.00 to 133.00
+isbn13: 556 outliers (5.91%)
+  Normal range: 9779544316725.00 to 9781602653445.00
+original_publication_year: 1031 outliers (10.33%)
+  Normal range: 1958.50 to 2042.50
+average_rating: 158 outliers (1.58%)
+  Normal range: 3.36 to 4.67
+ratings_count: 1163 outliers (11.63%)
+  Normal range: -27658.38 to 82280.62
+work_ratings_count: 1143 outliers (11.43%)
+  Normal range: -30275.62 to 91629.38
+work_text_reviews_count: 1005 outliers (10.05%)
+  Normal range: -2381.38 to 5819.62
+ratings_1: 1140 outliers (11.40%)
+  Normal range: -837.50 to 1918.50
+ratings_2: 1156 outliers (11.56%)
+  Normal range: -1889.88 to 4899.12
+ratings_3: 1149 outliers (11.49%)
+  Normal range: -6150.50 to 18549.50
+ratings_4: 1131 outliers (11.31%)
+  Normal range: -10520.88 to 31950.12
+ratings_5: 1158 outliers (11.58%)
+  Normal range: -12621.75 to 35260.25
+
+DUPLICATES REMOVED: 0
+
+FINAL DATA TYPES:
+--------------------------------------------------------------------------------
+book_id                        int64
+goodreads_book_id              int64
+best_book_id                   int64
+work_id                        int64
+books_count                    int64
+isbn                             str
+isbn13                       float64
+authors                          str
+original_publication_year    float64
+original_title                   str
+title                            str
+language_code                    str
+average_rating               float64
+ratings_count                  int64
+work_ratings_count             int64
+work_text_reviews_count        int64
+ratings_1                      int64
+ratings_2                      int64
+ratings_3                      int64
+ratings_4                      int64
+ratings_5                      int64
+image_url                        str
+small_image_url                  str
+
+FINAL COLUMN SUMMARY:
+--------------------------------------------------------------------------------
+  book_id: int64, 10000 non-null values
+  goodreads_book_id: int64, 10000 non-null values
+  best_book_id: int64, 10000 non-null values
+  work_id: int64, 10000 non-null values
+  books_count: int64, 10000 non-null values
+  isbn: str, 10000 non-null values
+  isbn13: float64, 10000 non-null values
+  authors: str, 10000 non-null values
+  original_publication_year: float64, 10000 non-null values
+  original_title: str, 10000 non-null values
+  title: str, 10000 non-null values
+  language_code: str, 10000 non-null values
+  average_rating: float64, 10000 non-null values
+  ratings_count: int64, 10000 non-null values
+  work_ratings_count: int64, 10000 non-null values
+  work_text_reviews_count: int64, 10000 non-null values
+  ratings_1: int64, 10000 non-null values
+  ratings_2: int64, 10000 non-null values
+  ratings_3: int64, 10000 non-null values
+  ratings_4: int64, 10000 non-null values
+  ratings_5: int64, 10000 non-null values
+  image_url: str, 10000 non-null values
+  small_image_url: str, 10000 non-null values
